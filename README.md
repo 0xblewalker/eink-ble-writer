@@ -1,6 +1,6 @@
-# E-Ink BLE Writer
+﻿# E-Ink BLE Writer
 
-A standalone Web Bluetooth tool for writing text and images to nRF5x e-paper displays. No app required — open the HTML file in your browser and connect.
+A standalone Web Bluetooth tool for writing text and images to nRF5x e-paper displays. No app required 鈥?open the HTML file in your browser and connect.
 
 ![E-Ink Display Demo](docs/demo.jpg)
 
@@ -52,14 +52,14 @@ Safari does not support Web Bluetooth. iOS users need [Bluefy](https://apps.appl
 
 ## Optional: Remote Push Server
 
-For remote updates (e.g., push messages from your computer to a display at home), see `server.py` — a minimal FastAPI backend that the frontend can poll for new content.
+For remote updates (e.g., push messages from your computer to a display at home), see `server.py` 鈥?a minimal FastAPI backend that the frontend can poll for new content.
 
 ## Acknowledgments
 
 This project is a Web Bluetooth client for the excellent [EPD-nRF5](https://github.com/tsl0922/EPD-nRF5) firmware by [@tsl0922](https://github.com/tsl0922), which is licensed under GPL-3.0. The firmware handles all e-paper display driving and BLE communication.
 
-This client (the HTML/JS code in this repository) is an independent work that communicates with EPD-nRF5 firmware over Bluetooth Low Energy, and is released under the MIT License.
+This client (the HTML/JS code in this repository) is an independent work that communicates with EPD-nRF5 firmware over Bluetooth Low Energy, and is released under the GPL-3.0 License.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+GPL-3.0 License. See [LICENSE](LICENSE) for details.
